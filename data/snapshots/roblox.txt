@@ -110,7 +110,7 @@ Request that Roblox stop using your child’s information and withdraw any conse
 When providing consent, receive direct notice of Roblox’s data notices.
 To exercise these rights, Roblox may require you to take action or provide additional information so we can verify your request, such as linking your account to your child’s account.
 To learn more about COPPA, you can visit the US Federal Trade Commission’s COPPA website: https://www.ftc.gov/news-events/topics/protecting-consumer-privacy-security/kids-privacy-coppa
-You can also learn more about COPPA by looking at this simple guide from the kidSAFE Seal Program – www.kidsafeseal.com/knowaboutcoppa.html
+You can also learn more about COPPA by looking at this simple guide from the kidSAFE Seal Program – A Parent’s Guide to COPPA
 When we collect your information
 Setting up a Roblox account
 Your first step to joining a Roblox experience is to set up a Roblox account. We’ll ask you to create a unique username and password so you can log into your account and access features on Roblox. We also ask you for your birthday and gender (gender is optional) so we can customize your experience on Roblox. Eligible users may set their account's display name to contain certain Personal Information.
