@@ -1,6 +1,22 @@
 {
   "changes": [
     {
+      "id": "facebook-20261215T100548",
+      "app_id": "facebook",
+      "app_name": "Facebook",
+      "detected_at": "2026-12-15T10:05:48+00:00",
+      "source_url": "https://www.facebook.com/privacy/policy/",
+      "risk": "Medium",
+      "risk_reason": "Removal of references to the United States Regional Privacy Notice may reduce visibility into specific consumer privacy rights available to US residents.",
+      "headline": "Facebook removed references to its United States Regional Privacy Notice.",
+      "what_changed": "Facebook deleted text that pointed users to the United States Regional Privacy Notice, which explained consumer privacy rights and how to exercise them. No new text was added in its place.",
+      "what_it_means": "It's less clear from this part of the policy where US users can find detailed information about their specific privacy rights, such as rights under state privacy laws.",
+      "what_you_can_do": "Look directly on Facebook's site or settings for a 'Your Privacy Rights' or 'US Regional Privacy Notice' section to review your rights, since the reference was removed from this part of the policy.",
+      "before_excerpt": "Read the United States Regional Privacy Notice for more details about how we handle Personal Information and how to exercise your rights.\nPrivacy notice for United States residents\nYou can learn more about the consumer privacy rights that may be available to you by reviewing the United States Regional Privacy Notice.",
+      "after_excerpt": "",
+      "ai_generated": true
+    },
+    {
       "id": "google-20261211T055328",
       "app_id": "google",
       "app_name": "Google",
