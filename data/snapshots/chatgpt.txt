@@ -34,11 +34,11 @@ italiano
 한국어
 latviešu
 lietuvių
-Macedonian
+македонски
 മലയാളം
 Malti
 मराठी
-Mongolian
+монгол
 norsk bokmål
 polski
 português (Brasil)
@@ -63,7 +63,7 @@ Türkçe
 Tiếng Việt
 中文 (中国)
 中文 (台灣)
-中文 (香港)
+中文 (中國香港特別行政區)
 Updated: September 10, 2026
 US privacy policy
 (Previous version)
