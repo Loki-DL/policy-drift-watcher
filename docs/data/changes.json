@@ -1,6 +1,22 @@
 {
   "changes": [
     {
+      "id": "tiktok-20261221T210445",
+      "app_id": "tiktok",
+      "app_name": "TikTok",
+      "detected_at": "2026-12-21T21:04:45+00:00",
+      "source_url": "https://www.tiktok.com/legal/page/us/privacy-policy/en",
+      "risk": "Medium",
+      "risk_reason": "TikTok can now keep some data from children under 13 instead of fully deleting it, specifically for age-checking purposes.",
+      "headline": "TikTok will now keep some data from underage users instead of deleting it all.",
+      "what_changed": "Previously, TikTok said it would fully delete a child's personal information and close their account if collected outside the kids' experience. Now, TikTok may retain limited data for 'age assurance' purposes (to help detect users' ages) or if required by law.",
+      "what_it_means": "If a child under 13 is found using the regular app, TikTok no longer promises to delete all their data—some information may be kept to help verify ages in the future.",
+      "what_you_can_do": "If you believe a child under 13 is using TikTok outside the kids' experience, report it through TikTok's feedback form; otherwise no action is needed.",
+      "before_excerpt": "If we become aware that a Child’s personal information has been collected outside of this separate experience for Children, we will delete this information in accordance with applicable law and terminate the Child’s account. If you believe there is a user of the Services who is below the age of 13 (excluding any users of this separate experience for Children), please contact us at https://www.tiktok.com/legal/report/feedback.",
+      "after_excerpt": "If we become aware that a Child’s personal information has been collected outside of this separate experience for Children, we will delete this information and terminate the Child’s account, except where retention is necessary for age assurance purposes or otherwise required by applicable law. For example, TikTok may retain limited information collected from the Child solely to develop and use tools that help infer a user's age, or where retention is needed to comply with legal obligations.\nIf you believe there is a user of the Services who is below the age of 13 (excluding any users of this separate experience for Children), please contact us at https://www.tiktok.com/legal/report/feedback.",
+      "ai_generated": true
+    },
+    {
       "id": "instagram-20261219T170652",
       "app_id": "instagram",
       "app_name": "Instagram",

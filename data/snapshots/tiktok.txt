@@ -9,7 +9,7 @@ Privacy Policy Updates
 Contact Us
 U.S.
 Privacy Policy
-Last updated: July 15, 2026
+Last updated: December 21, 2026
 This Privacy Policy applies to TikTok services (the “Services”), which include TikTok apps, websites, software, and related services, accessed via any platform or device, that link to this Privacy Policy, as well as TikTok Ad Network. The Services are operated by TikTok USDS Joint Venture LLC (“TikTok USDS Joint Venture”, “we” or “us”).
 We are committed to protecting and respecting your privacy. This Privacy Policy explains how we collect, use, share, and otherwise process the personal information of users and other individuals in connection with the Services. For information about how we collect, use, share, and otherwise process consumer health data as defined under Washington’s My Health My Data Act and other similar state laws, please refer to the Consumer Health Data Privacy Policy. If you are a teen, please see the Privacy Policy - Teen Summary for a summary of this Privacy Policy.
 Capitalized terms that are not defined in this Privacy Policy have the meaning given to them in the Terms of Service.
@@ -103,7 +103,8 @@ The retention periods are different depending on different criteria, such as the
 Subject to applicable laws, including Executive Order 14352 and any compliance obligations thereunder, we may transmit your information outside of the United States, for purposes of sharing with recipients as described in this Privacy Policy.
 Children and Teens
 The privacy of children is important to us. We provide a separate experience for users under age 13 (“Child” or “Children”) (as well as users who are 13 years old in Florida) in the United States, in which we collect and process only limited information. Please see our Children’s Privacy Policy to learn more.
-If we become aware that a Child’s personal information has been collected outside of this separate experience for Children, we will delete this information in accordance with applicable law and terminate the Child’s account. If you believe there is a user of the Services who is below the age of 13 (excluding any users of this separate experience for Children), please contact us at https://www.tiktok.com/legal/report/feedback.
+If we become aware that a Child’s personal information has been collected outside of this separate experience for Children, we will delete this information and terminate the Child’s account, except where retention is necessary for age assurance purposes or otherwise required by applicable law. For example, TikTok may retain limited information collected from the Child solely to develop and use tools that help infer a user's age, or where retention is needed to comply with legal obligations.
+If you believe there is a user of the Services who is below the age of 13 (excluding any users of this separate experience for Children), please contact us at https://www.tiktok.com/legal/report/feedback.
 As a parent or guardian, you can also request to delete the account of your Child or to download their data, by contacting us at https://www.tiktok.com/legal/report/privacy. Depending on your state of residence, you may also have the ability to exercise these rights over your teen’s account, or to exercise other rights in connection with your Child or teen by contacting us at https://www.tiktok.com/legal/report/privacy. We will address these requests in accordance with applicable law.
 If you are a parent or guardian of a teen, our Guardian's Guide contains information and resources to help you understand the Services and the tools and controls you can use.
 Other Rights
