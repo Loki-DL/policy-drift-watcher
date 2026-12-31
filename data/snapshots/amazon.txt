@@ -1,5 +1,9 @@
+Help & Customer Service
+Find more solutions
+Security and Privacy ›
+Legal Policies ›
 Amazon.com Privacy Notice
-Last updated: June 30, 2026. View the prior version of this Privacy Notice.
+Last updated: December 31, 2026. View the prior version of this Privacy Notice.
 We know that you care how information about you is used and shared, and we appreciate your trust that we will do so carefully and sensibly. This Privacy Notice describes how Amazon.com and its affiliates (collectively "Amazon") collect and process your personal information through Amazon products, services, stores, website and physical locations, devices and applications that reference this Privacy Notice (together "Amazon Services"). By using Amazon Services, you are consenting to the practices described in this Privacy Notice.
 Please read our Additional State-Specific Privacy Disclosures and Consumer Health Data Privacy Disclosure for additional information about the processing of your personal data and your rights under applicable U.S. state data privacy laws.
 What Personal Information About Customers Does Amazon Collect?
@@ -63,6 +67,7 @@ You may adjust your personalized advertising preferences by visiting Your Ads Pr
 The Help feature on most browsers and devices will tell you how to prevent your browser or device from accepting new cookies or other identifiers, how to have the browser notify you when you receive a new cookie, or how to block cookies altogether. Because cookies and identifiers allow you to take advantage of some essential features of Amazon Services, we recommend that you leave them turned on. For instance, if you block or otherwise reject our cookies, you will not be able to add items to your Shopping Cart, proceed to Checkout, or use any Services that require you to Sign in. For more information about cookies and other identifiers, see our Cookies Notice.
 If you want to browse our websites without linking the browsing history to your account, you may do so by signing out of your account and blocking cookies on your browser.
 You can manage the recommendations you receive in our store at Improve Your Recommendations, and you can remove recommendations you don’t want to see by unchecking the “Use this item for recommendations” toggle on the right side of the page for each item. You can edit Your Browsing History, as well.
+Amazon offers several products and services that can be shared with others—for example, programs like Amazon Family, shared lists, or profiles you can create under your Amazon account. When you use these features, you may share information such as order history, video watch history, recommendations, and other account information with the other participants, who may also share such information with you. These features will typically provide options regarding your sharing preferences, or you may stop participating in these features at any time.
 You will also be able to opt out of certain other types of data usage by updating your settings on the applicable Amazon website (for example, Manage Your Content and Devices), device, or application. Learn more about certain devices at our Privacy Settings FAQ page. Most non-Amazon devices also provide users with the ability to change device permissions (for example, disable/access location services, contacts). For most devices, these controls are located in the device's settings menu. If you have questions about how to change your device permissions on devices manufactured by third parties, we recommend you contact your mobile service carrier or your device manufacturer.
 If you are a seller, you can add or update certain information in Seller Central, update your account information by accessing your Seller Account Information, and adjust your email or other communications you receive from us by updating your Notification Preferences.
 If you are an author, you can add or update the information you have provided in the Author Portal and Author Central by accessing your accounts in the Author Portal and Author Central, respectively.
@@ -90,7 +95,7 @@ provide information in Your Account (and you might have more than one if you hav
 talk to or otherwise interact with our Alexa Voice service;
 upload your contacts;
 configure your settings on, provide data access permissions for, or interact with an Amazon device or service;
-provide information in your Seller Account , Kindle Direct Publishing account , Developer account , or any other account we make available that allows you to develop or offer software, goods, or services to Amazon customers;
+provide information in your Seller Account, Kindle Direct Publishing account, Developer account, or any other account we make available that allows you to develop or offer software, goods, or services to Amazon customers;
 offer your products or services on or through Amazon Services;
 use Login with Amazon or otherwise link your Amazon account to a third-party business;
 communicate with us by phone, email, or otherwise;
@@ -157,3 +162,33 @@ Your Profile (including your product Reviews, Recommendations, Reminders and per
 If you are a seller, you can access your account and other information, and adjust your communications preferences, by updating your account in Seller Central.
 If you are an author, you can access your account and other information, and update your accounts, on the Kindle Direct Publishing (KDP) or Author Central website, as applicable.
 If you are a developer participating in our Developer Services Program, you can access your account and other information, and adjust your communications preferences, by updating your accounts in the Developer Services Portal.
+Was this information helpful?
+Yes
+‹ All Help Topics
+Legal Policies
+Consumer Health Data Privacy Disclosure
+3rd Party Licensing Notice
+AMAZON INFLUENCER TERMS & CONDITIONS FOR SPONSORED CONTENT
+Conditions of Use
+Communications with Amazon Employees
+Amazon.com Privacy Notice
+Amazon Group Companies
+Amazon Trademark Usage Guidelines
+Amazon.com Gift Card and Electronic Message Customization Service Terms
+Generative AI Development Disclosure
+Amazon Settlement
+California Device Protection Request
+PRE-ARBITRATION DISPUTE RESOLUTION PROCEDURE
+Quick solutions
+Your Orders
+Track or cancel orders
+Returns & Refunds
+Exchange or return items
+Manage Prime
+Cancel or view benefits
+Payment Settings
+Add or edit payment methods
+Carrier Info
+Shipping carrier information
+Account Settings
+Change email or password
