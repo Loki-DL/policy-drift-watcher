@@ -1,6 +1,22 @@
 {
   "changes": [
     {
+      "id": "amazon-20270101T195329",
+      "app_id": "amazon",
+      "app_name": "Amazon",
+      "detected_at": "2027-01-01T19:53:29+00:00",
+      "source_url": "https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ",
+      "risk": "Unreviewed",
+      "risk_reason": "The automatic summary failed, so this change hasn't been rated.",
+      "headline": "Amazon changed its privacy policy",
+      "what_changed": "The policy text changed, but the automatic summary couldn't be created.",
+      "what_it_means": "Compare the before and after text below to see what's different.",
+      "what_you_can_do": "Review the changed text, or check again after the next daily run.",
+      "before_excerpt": "",
+      "after_excerpt": "Test: amzn-nv-flyout-healthy-choice\nTest: nav-rufus-disc-txt\nTest: a-truncate-cut\nTest: sp-cc-wrapper\nTest: .mo-wp\nTest: .a-image-container\nTest: sp-cc\nTest: .amzn-box-inner\nTest: .js-order-card\nTest: pldn-deep-link\nTest: add-to-cart-btn\nTest: amzn-nav-app-banner-container\nTest: .sparkle-container",
+      "ai_generated": true
+    },
+    {
       "id": "instagram-20261231T195152",
       "app_id": "instagram",
       "app_name": "Instagram",
